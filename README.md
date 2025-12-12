@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/fake-gps.png" alt="Fake GPS Detection Banner" width="100%">
+  <img src="./public/fake-gps-1.png" alt="Fake GPS Detection Banner" width="100%">
 </div>
 
 # 🌍 Fake GPS Detection
